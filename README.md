@@ -6,11 +6,14 @@ Data flow from zero to mastery: process, clean, transform, filter, merge and ana
 
 | Folder | Content |
 |---|---|
-| [`09_projects/titanic analysis/`](09_projects/titanic%20analysis/) | Titanic survival analysis notebook (`Data_Flow.ipynb`) and its dataset (`Titanic.csv`) |
+| [`01_basics/`](01_basics/) | 13 introductory pandas notebooks (`01_what_is_pandas.ipynb` to `13_mini_project.ipynb`), `cheatsheet_basics.md`, `exercises/`, and `solutions/` |
+| [`02_basics/`](02_basics/) | Data cleaning lessons (planned) |
+| [`03_transforming/`](03_transforming/) | Data transformation lessons (planned) |
+| [`09_projects/titanic analysis/`](09_projects/titanic%20analysis/) | Titanic survival analysis notebook (`Data_Flow.ipynb`), dataset (`Titanic.csv`), and `requirements.txt` |
 
 ### Titanic analysis
 
-The notebook (comments in French) walks through a complete small analysis:
+The notebook (comments in French) walks through a complete exploratory analysis:
 
 1. Load the CSV and explore it (`head`, `shape`, `info`, `describe`)
 2. Find missing values and duplicates, fill missing ages with the median, drop duplicates
@@ -21,15 +24,15 @@ The notebook (comments in French) walks through a complete small analysis:
 ## Run it
 
 ```bash
-pip install pandas numpy matplotlib seaborn jupyter
+pip install -r "09_projects/titanic analysis/requirements.txt"
 jupyter notebook "09_projects/titanic analysis/Data_Flow.ipynb"
 ```
 
 ## To do
 
-- [ ] Add the lesson folders that lead up to `09_projects` (loading, selecting, transforming, merging, grouping and so on)
-- [ ] Add a `requirements.txt`
-- [ ] Add pandas cheatsheets
-- [ ] Add exercises with solutions for each lesson
+- [x] Add a `requirements.txt`
+- [ ] Add the remaining lesson folders leading up to `09_projects` (`02_basics`, `03_transforming`, aggregation, combining, time series)
+- [ ] Add pandas cheatsheets across all modules (`01_basics/cheatsheet_basics.md` is included)
+- [ ] Add exercises with solutions for each remaining lesson
 - [ ] Add more projects, for example retail data cleanup
-- [ ] Add a short conclusion to the Titanic notebook with the main findings
+- [ ] Add a short English summary / conclusion to the Titanic notebook with the main findings
